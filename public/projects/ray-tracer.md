@@ -1,6 +1,6 @@
 # Ray Tracer
 
-###### Last Updated: June 2025
+###### Last Updated: June 2026
 
 ![8K Image](/projects/images/ray-tracer-1.jpeg '8K Image')
 

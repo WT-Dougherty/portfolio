@@ -1,1 +1,10 @@
-<app-project-view></app-project-view>
+<div class="mx-auto text-center mt-10 space-y-10 md:space-y-16 w-4/5 md:w-sm xl:w-lg font-ButlerPro">
+  @for (project of projects; track project.filePath) {
+    <app-project-link
+      [name]="project.name"
+      [filePath]="project.filePath"
+      [imagePath]="project.imagePath"
+      [date]="project.date"
+    />
+  }
+</div>
