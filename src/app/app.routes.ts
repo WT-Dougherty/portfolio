@@ -2,6 +2,7 @@ import { Routes } from '@angular/router';
 import { HomePage } from './pages/home/components/home-page/home-page';
 import { ContactPage } from './pages/contact/components/contact-page/contact-page';
 import { WorkPage } from './pages/work/components/work-page/work-page';
+import { ProjectView } from './pages/work/components/project-view/project-view';
 
 export const routes: Routes = [
   {
@@ -10,9 +11,14 @@ export const routes: Routes = [
     title: 'Home Page',
   },
   {
-    path: 'work',
+    path: 'projects',
     component: WorkPage,
-    title: 'My Work',
+    title: 'My Projects',
+  },
+  {
+    path: 'projects/view',
+    component: ProjectView,
+    title: 'Project',
   },
   {
     path: 'contact',

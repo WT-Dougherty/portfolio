@@ -1,0 +1,11 @@
+<div class="hover:scale-101 transition-transform duration-300">
+  <a [routerLink]="['/projects/view']" [queryParams]="{ project: filePath() }">
+    <div class="relative overflow-hidden rounded-lg">
+      <img [src]="imagePath()" [alt]="name()" class="w-full opacity-80" />
+      <div class="absolute bottom-0 left-0 w-full px-4 py-3">
+        <p class="text-white/90 text-lg font-ButlerPro">{{ name() }}</p>
+        <p class="text-white/80 text-sm font-ButlerPro">{{ date() }}</p>
+      </div>
+    </div>
+  </a>
+</div>
